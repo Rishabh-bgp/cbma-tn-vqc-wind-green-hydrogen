@@ -15,6 +15,8 @@ Er. Rishabh Aryan, Sonam Eyden, Manimozhi I and Prof. Dr. Tryambak Hiwarkar, "Qu
 
 Authors: Rishabh Aryan, Sonam Eyden, Manimozhi I and Prof. Dr. Tryambak Hiwarkar. Any simplifications in this Python rebuild are noted under Limitations.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 Three branches are fused into one regression head:
